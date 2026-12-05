@@ -18,7 +18,7 @@
   "hero": {
     "enabled": true,
     "slide1": {
-      "image": "https://cdn2.steamgriddb.com/hero_thumb/0e346568bf7aee58d1556688ba2ce9bc.jpg",
+      "image": "https://github.com/Montrase/aimstore-api/blob/main/public/GTA%20VI.png?raw=true",
       "title": {
         "fr": "GTA VI sur PC",
         "en": "GTA 6 on PC"
