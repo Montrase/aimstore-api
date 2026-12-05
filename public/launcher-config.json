@@ -18,22 +18,22 @@
   "hero": {
     "enabled": true,
     "slide1": {
-      "image": "https://github.com/Montrase/aimstore-api/blob/main/public/AIMAFF.jpg?raw=true",
+      "image": "https://cdn2.steamgriddb.com/hero_thumb/0e346568bf7aee58d1556688ba2ce9bc.jpg",
       "title": {
-        "fr": "Rejoignez la communauté AimStore ",
-        "en": "Join the AimStore community"
+        "fr": "GTA VI sur PC",
+        "en": "GTA 6 on PC"
       },
       "text": {
-        "fr": "Rejoignez la communauté sur discord pour en découvrir davantage sur aimstore et être au courant des derniers correctifs et nouveaux jeux",
-        "en": "Join the community on Discord to discover more about Aimstore and stay up to date with the latest patches and new games."
+        "fr": "Répondez au sondage pour décider de la disponibilité de GTA 6 sur AimStore.",
+        "en": "Take the survey to decide on the availability of GTA 6 on AimStore."
       },
       "button": {
         "label": {
-          "fr": "Découvrir",
-          "en": "Discover"
+          "fr": "Voter",
+          "en": "Voter"
         },
         "type": "external",
-        "target": "https://discord.gg/X6u4tpQRS"
+        "target": "https://discord.gg/EeGrDpN8kx"
       }
     },
     "slide2": {
