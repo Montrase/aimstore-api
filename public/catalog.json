@@ -5263,7 +5263,8 @@
     },
     "carousel": false,
     "logo": "https://cdn2.steamgriddb.com/logo/41d7028df61089ed54e5f01e6f7e5e2a.png",
-    "addedAt": "2026-11-20T12:13:29.566Z"
+    "addedAt": "2026-11-20T12:13:29.566Z",
+    "featured": true
   },
   {
     "id": 81,
@@ -6909,8 +6910,7 @@
     "carousel": false,
     "steamAppId": 976310,
     "logo": "https://cdn2.steamgriddb.com/logo/c4127b9194fe8562c64dc0f5bf2c93bc.png",
-    "addedAt": "2026-11-20T21:07:18.954Z",
-    "featured": true
+    "addedAt": "2026-11-20T21:07:18.954Z"
   },
   {
     "id": 105,
@@ -6995,8 +6995,7 @@
     "carousel": false,
     "steamAppId": 1971870,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971870/logo.png",
-    "addedAt": "2026-11-20T21:12:02.034Z",
-    "featured": true
+    "addedAt": "2026-11-20T21:12:02.034Z"
   },
   {
     "id": 106,
@@ -7233,8 +7232,7 @@
     "carousel": false,
     "steamAppId": 19900,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19900/logo.png",
-    "addedAt": "2026-11-20T21:31:30.111Z",
-    "featured": true
+    "addedAt": "2026-11-20T21:31:30.111Z"
   },
   {
     "id": 109,
@@ -7647,8 +7645,7 @@
     },
     "carousel": false,
     "addedAt": "2026-11-20T21:50:59.721Z",
-    "logo": "https://cdn2.steamgriddb.com/logo/ba4002d88b8860b6a684ade8357aba56.png",
-    "featured": true
+    "logo": "https://cdn2.steamgriddb.com/logo/ba4002d88b8860b6a684ade8357aba56.png"
   },
   {
     "id": 115,
@@ -7856,8 +7853,7 @@
     "carousel": false,
     "steamAppId": 4384550,
     "logo": "https://cdn2.steamgriddb.com/logo/e58208deb3a60b5ab5f071f1b0535da3.png",
-    "addedAt": "2026-11-20T21:57:57.853Z",
-    "featured": true
+    "addedAt": "2026-11-20T21:57:57.853Z"
   },
   {
     "id": 118,
@@ -8123,8 +8119,7 @@
     },
     "carousel": false,
     "logo": "https://cdn2.steamgriddb.com/logo/3e26fe68d7bb168d9a4f99f251e08ae3.png",
-    "addedAt": "2026-11-20T23:14:20.176Z",
-    "featured": true
+    "addedAt": "2026-11-20T23:14:20.176Z"
   },
   {
     "id": 122,
@@ -8743,8 +8738,7 @@
     },
     "carousel": false,
     "logo": "https://cdn2.steamgriddb.com/logo/3e15bc5fa2dc63605c64a2afbee14366.png",
-    "addedAt": "2026-11-24T15:11:27.579Z",
-    "featured": true
+    "addedAt": "2026-11-24T15:11:27.579Z"
   },
   {
     "id": 132,
@@ -8823,8 +8817,7 @@
     "carousel": false,
     "steamAppId": 476600,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476600/logo.png",
-    "addedAt": "2026-11-24T15:16:42.368Z",
-    "featured": true
+    "addedAt": "2026-11-24T15:16:42.368Z"
   },
   {
     "id": 133,
@@ -9365,7 +9358,8 @@
     "carousel": true,
     "steamAppId": 1030300,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/logo.png",
-    "addedAt": "2026-12-19T06:17:52.408Z"
+    "addedAt": "2026-12-19T06:17:52.408Z",
+    "featured": true
   },
   {
     "id": 141,
@@ -9451,7 +9445,8 @@
     "carousel": true,
     "steamAppId": 3010850,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/logo.png",
-    "addedAt": "2026-12-19T06:21:08.669Z"
+    "addedAt": "2026-12-19T06:21:08.669Z",
+    "featured": true
   },
   {
     "id": 142,
@@ -9509,6 +9504,7 @@
     "reqRec": {},
     "carousel": true,
     "logo": "https://cdn2.steamgriddb.com/logo/5e98be1eed79374e1edd72f4b1d838b4.png",
-    "addedAt": "2026-12-19T06:25:47.601Z"
+    "addedAt": "2026-12-19T06:25:47.601Z",
+    "featured": true
   }
 ]
