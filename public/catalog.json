@@ -9060,7 +9060,7 @@
       "gpu": "GTX 1060",
       "storage": "5 GB d'espace disque disponible"
     },
-    "carousel": true,
+    "carousel": false,
     "steamAppId": 521890,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521890/logo.png",
     "addedAt": "2026-11-24T15:32:20.248Z"
@@ -9147,7 +9147,7 @@
       "gpu": "GeForce GTX 1660 Ti / AMD Radeon RX Vega 56",
       "storage": "20 GB d'espace disque disponible"
     },
-    "carousel": true,
+    "carousel": false,
     "steamAppId": 1321680,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1321680/logo.png",
     "addedAt": "2026-11-24T15:34:21.764Z"
@@ -9217,7 +9217,7 @@
       "cpu": "Intel Core i5-2500K 3.3 GHz",
       "gpu": "Nvidia GeForce GTX 750 Ti"
     },
-    "carousel": true,
+    "carousel": false,
     "addedAt": "2026-11-24T15:36:09.622Z"
   },
   {
@@ -9284,5 +9284,231 @@
     "carousel": true,
     "logo": "https://cdn2.steamgriddb.com/logo/4ba3c163cd1efd4c14e3a415fa0a3010.png",
     "addedAt": "2026-11-24T18:53:42.026Z"
+  },
+  {
+    "id": 140,
+    "title": "Hollow Knight: Silksong",
+    "category": "Aventure",
+    "sourceVersion": 1,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero.jpg?t=1797001238",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg?t=1797001238",
+    "sizeNum": 8,
+    "size": "8 GB",
+    "publisher": "Team Cherry",
+    "pegi": 0,
+    "tags": [
+      "action",
+      "aventure",
+      "indépendant"
+    ],
+    "description": "Découvrez un vaste royaume maudit dans Hollow Knight: Silksong ! Explorez, combattez et survivez tout en grimpant jusqu'au sommet de terres maudites par la soie et les mélodies.",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1030300/970174968/f2c514c96548048dd1dca6ef500877916b75fe5a/1755841475/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186996/ac1c4277feccd41b0866ffec5d0d40b605df1851/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1030300/209267/a7f0f21deb650c2ebbd0e7a9bcd44a1b8c8b5868/1751178761/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256742997/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d1a893ec6357b347a55ed929833ba793b57a79d2/ss_d1a893ec6357b347a55ed929833ba793b57a79d2.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/1b93e8131cb6f4bd9e3791a606d0da8f9ee78276/ss_1b93e8131cb6f4bd9e3791a606d0da8f9ee78276.1920x1080.jpg?t=1797001238"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d20b045b8bdaea6ace2ca4170875772b439c2c2e/ss_d20b045b8bdaea6ace2ca4170875772b439c2c2e.1920x1080.jpg?t=1797001238"
+      }
+    ],
+    "reqMin": {
+      "os": "Windows 10 version 21H1 (build 19043) or newer",
+      "cpu": "Intel Core i3-3240, AMD FX-4300",
+      "ram": "4 GB de mémoire",
+      "gpu": "GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)",
+      "storage": "8 GB d'espace disque disponible"
+    },
+    "reqRec": {
+      "os": "Windows 10 version 21H1 (build 19043) or newer",
+      "cpu": "Intel Core i5-3470",
+      "ram": "8 GB de mémoire",
+      "gpu": "GeForce GTX 1050 (2GB), Radeon R9 380 (2GB)",
+      "storage": "8 GB d'espace disque disponible"
+    },
+    "carousel": true,
+    "steamAppId": 1030300,
+    "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/logo.png",
+    "addedAt": "2026-12-19T06:17:52.408Z"
+  },
+  {
+    "id": 141,
+    "title": "Gears of War: E-Day",
+    "category": "Aventure",
+    "sourceVersion": 1,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg?t=1794241534",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/b5751ae4302e34a0fdc216f7d23ba07a8d041443/library_hero.jpg?t=1794241534",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/976e1a03f1dd94a80d962fdd734efe0d79b407f4/capsule_616x353.jpg?t=1794241534",
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule.jpg?t=1794241534",
+    "sizeNum": 115,
+    "size": "115 GB",
+    "publisher": "Xbox Game Studios",
+    "pegi": 18,
+    "tags": [
+      "action",
+      "aventure"
+    ],
+    "description": "Vivez le jour de l’Émergence : l’histoire brutale des origines de l’une des franchises de jeux de tir à la troisième personne les plus acclamées.",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3010850/1940524105/b0ae8872f94334c8614588f643fd9ad11285334e/1787249918/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404320/0e65fac4a0fafbb75ebacdc3b76e18de2e3094a8/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/82631b6762963c60ad1ea684fac235686a10027b/ss_82631b6762963c60ad1ea684fac235686a10027b.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/37897def33e3cf6f7783c853aafb8dcc48b16a69/ss_37897def33e3cf6f7783c853aafb8dcc48b16a69.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3010850/1585334277/83d5e34a3b7cb553354d3c932830498f8decccd2/1780960588/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257353899/31daf12e0437fd981e9c67e57dd98a46ca631b03/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/4a5afdf34569097c3db927612f24a24c8766a956/ss_4a5afdf34569097c3db927612f24a24c8766a956.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/9a6bfbc4ee6c9ad07493769c20a43271f554490a/ss_9a6bfbc4ee6c9ad07493769c20a43271f554490a.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3010850/292189671/8727fa1e2c26732fa1ed2c43e57902fd5f30bc12/1792082337/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257463218/65567d458ae84b43c49dcd9dadccd23a44420331/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/9c34dc39d73fcb6acb8ac444f20026a1e5194956/ss_9c34dc39d73fcb6acb8ac444f20026a1e5194956.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/e3833eef1e791059ccc552657987135061dd1e22/ss_e3833eef1e791059ccc552657987135061dd1e22.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/9f53d13358740a67674a6adb86fbb7a8289bde0f/ss_9f53d13358740a67674a6adb86fbb7a8289bde0f.1920x1080.jpg?t=1794241534"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/b5ba5567b6da5c30f4825517750aad1c16c2806a/ss_b5ba5567b6da5c30f4825517750aad1c16c2806a.1920x1080.jpg?t=1794241534"
+      }
+    ],
+    "reqMin": {
+      "os": "Windows 10 64-bit 22H 19045.7291",
+      "cpu": "AMD Ryzen 5 2600X / Intel i7‑6850K / i5‑10400",
+      "ram": "12 GB de mémoire",
+      "gpu": "Hardware Ray Tracing capable GPU is required. NVIDIA GeForce RTX 5050 / NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 / Radeon RX 9060",
+      "storage": "115 GB d'espace disque disponible"
+    },
+    "reqRec": {
+      "os": "Windows 11 64bit (25H2) or newer",
+      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
+      "ram": "16 GB de mémoire",
+      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+      "storage": "115 GB d'espace disque disponible"
+    },
+    "carousel": true,
+    "steamAppId": 3010850,
+    "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/logo.png",
+    "addedAt": "2026-12-19T06:21:08.669Z"
+  },
+  {
+    "id": 142,
+    "title": "The Elder Scrolls V: Skyrim - Anniversary Edition",
+    "category": "RPG",
+    "sourceVersion": 1,
+    "image": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar1do1.jpg",
+    "banner": "https://images.igdb.com/igdb/image/upload/t_1080p/ar1do1.jpg",
+    "thumb": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar1do1.jpg",
+    "poster": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa9tq.jpg",
+    "sizeNum": 0,
+    "size": "",
+    "publisher": "Bethesda Softworks",
+    "pegi": 18,
+    "tags": [
+      "role-playing (rpg)",
+      "adventure"
+    ],
+    "description": "The Elder Scrolls V: Skyrim - Anniversary Edition contains the full game plus all three expansions and over 500 pieces of unique content from Creation Club, including pre-existing and new quests, dungeons, bosses, weapons, spells and more!",
+    "media": [
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2do.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2dr.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2e0.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2ds.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2dm.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2dq.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2dv.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://images.igdb.com/igdb/image/upload/t_1080p/scj2dy.jpg"
+      }
+    ],
+    "reqMin": {},
+    "reqRec": {},
+    "carousel": true,
+    "logo": "https://cdn2.steamgriddb.com/logo/5e98be1eed79374e1edd72f4b1d838b4.png",
+    "addedAt": "2026-12-19T06:25:47.601Z"
   }
 ]
