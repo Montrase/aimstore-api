@@ -103,7 +103,7 @@
   },
   "update": {
     "required": true,
-    "minVersion": "1.0.5",
+    "minVersion": "1.0.6",
     "message": {
       "fr": "Cette version apporte quelques correctifs importants : la mise à jour est obligatoire.",
       "en": "This version fixes an important issue: the update is required."
