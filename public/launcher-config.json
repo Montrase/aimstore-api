@@ -56,22 +56,22 @@
       }
     },
     "slide3": {
-      "image": "",
+      "image": "https://github.com/Montrase/aimstore-api/blob/main/public/aimstore-discord.jpg?raw=true",
       "title": {
-        "fr": "",
-        "en": ""
+        "fr": "Rejoins la communauté",
+        "en": "Join the community"
       },
       "text": {
-        "fr": "",
-        "en": ""
+        "fr": "Participez à des sondages, signaler des bugs et des problèmes, proposez vos jeux, restez informé des dernières actualités et mise à jours échangez avec la communauté.",
+        "en": "Participate in surveys, report bugs and issues, suggest your own games, stay informed about the latest news and updates, and engage with the community."
       },
       "button": {
         "label": {
           "fr": "Découvrir",
           "en": "Discover"
         },
-        "type": "game",
-        "target": ""
+        "type": "external",
+        "target": "https://discord.gg/yjDKauEbe5"
       }
     },
     "slide4": {
