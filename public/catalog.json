@@ -522,7 +522,8 @@
       "gpu": "NVIDIA GTX 660 (2 Go VRAM) / AMD HD 7870 (2 Go VRAM)"
     },
     "logo": "https://cdn2.steamgriddb.com/logo/e5b294b70c9647dcf804d7baa1903918.png",
-    "carousel": false
+    "carousel": false,
+    "sourceVersion": 2
   },
   {
     "id": 11,
@@ -9274,7 +9275,7 @@
     "reqRec": {
       "os": "Vista, 7"
     },
-    "carousel": true,
+    "carousel": false,
     "logo": "https://cdn2.steamgriddb.com/logo/4ba3c163cd1efd4c14e3a415fa0a3010.png",
     "addedAt": "2026-11-24T18:53:42.026Z"
   },
@@ -9355,7 +9356,7 @@
       "gpu": "GeForce GTX 1050 (2GB), Radeon R9 380 (2GB)",
       "storage": "8 GB d'espace disque disponible"
     },
-    "carousel": true,
+    "carousel": false,
     "steamAppId": 1030300,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/logo.png",
     "addedAt": "2026-12-19T06:17:52.408Z",
@@ -9442,7 +9443,7 @@
       "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
       "storage": "115 GB d'espace disque disponible"
     },
-    "carousel": true,
+    "carousel": false,
     "steamAppId": 3010850,
     "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/logo.png",
     "addedAt": "2026-12-19T06:21:08.669Z",
@@ -9506,5 +9507,256 @@
     "logo": "https://cdn2.steamgriddb.com/logo/5e98be1eed79374e1edd72f4b1d838b4.png",
     "addedAt": "2026-12-19T06:25:47.601Z",
     "featured": true
+  },
+  {
+    "id": 143,
+    "title": "Goat Simulator: Remastered",
+    "category": "Simulation",
+    "sourceVersion": 1,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1762930/capsule_616x353.jpg?t=1748853688",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1762930/library_hero.jpg?t=1748853688",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1762930/capsule_616x353.jpg?t=1748853688",
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1762930/library_600x900.jpg?t=1748853688",
+    "sizeNum": 12,
+    "size": "12 GB",
+    "publisher": "Coffee Stain Publishing",
+    "pegi": 12,
+    "tags": [
+      "aventure",
+      "occasionnel",
+      "simulation"
+    ],
+    "description": "Goat Simulator Remastered est le dernier né de la technologie de simulation caprine. Votre jeu chaotique préféré est de retour avec des graphismes mis à jour, l'ensemble des DLC et toujours plus de bugs. Réécrivez l'histoire avec vos touches ZQSD.",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1762930/768492/de00ed85388cbb66d51375d47278c79c6760aaaf/1750733367/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257062959/a61d42e46b6ec11b92d2a6183d6014adc1c07d3c/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_c0feb9e90d38780ee92fe0777085607323c2e3b7.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_dadcc6b728ed61b10b0e77b130fcbbc2e7f5ecd1.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1762930/741346/b29e1dbea1d63df540c0fcdf489cb4309b2f5f88/1750733358/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257046762/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_bb0120ebab31271b9c931b732a3772c723b4d19e.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_09bcecdb6b60d79b8d29d58ce1e171dfee2641c3.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_0aca8274f6d27bc025cb7134818a247fb36a5be1.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_b979054d3bf56f4e93349c78291429070db8cd67.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_f93b507dc486e5d559d51f616c484af21605b391.1920x1080.jpg?t=1748853688"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1762930/ss_8ca1c5fa1de181a89e9f32dc7543c3d76425775d.1920x1080.jpg?t=1748853688"
+      }
+    ],
+    "reqMin": {
+      "os": "Windows 10",
+      "cpu": "i5 4690k",
+      "ram": "8 GB de mémoire",
+      "gpu": "GTX 1050 Ti (4GB VRAM)",
+      "storage": "12 GB d'espace disque disponible"
+    },
+    "reqRec": {
+      "os": "Windows 10",
+      "cpu": "i5 9400F",
+      "ram": "16 GB de mémoire",
+      "gpu": "GTX 1070 (8GB VRAM)",
+      "storage": "12 GB d'espace disque disponible"
+    },
+    "carousel": true,
+    "steamAppId": 1762930,
+    "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1762930/logo.png",
+    "addedAt": "2026-12-22T11:31:52.419Z"
+  },
+  {
+    "id": 144,
+    "title": "Goat Simulator 3",
+    "category": "Simulation",
+    "sourceVersion": 1,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/c4fc042953ab7e80a39037e09748b2130e9a4c96/capsule_616x353.jpg?t=1796632203",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/5938d1826221ce83141ab3718d26aca3aff51c0c/library_hero.jpg?t=1796632203",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/c4fc042953ab7e80a39037e09748b2130e9a4c96/capsule_616x353.jpg?t=1796632203",
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/d7d339a57cacfaef7632bdd3b5f9e999eb7fc22d/library_600x900.jpg?t=1796632203",
+    "sizeNum": 12,
+    "size": "12 GB",
+    "publisher": "Coffee Stain Publishing",
+    "pegi": 12,
+    "tags": [
+      "aventure",
+      "occasionnel",
+      "simulation"
+    ],
+    "description": "Pilgor revient ! Rassemblez votre troupeau et découvrez Goat Simulator 3, le tout nouveau (sur Steam) jeu sandbox ultra réaliste de vie à la ferme. Invitez jusqu'à trois amis et semez le chaos en coopératif local ou en ligne, ou détruisez votre amitié avec nos mini-jeux !",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/850190/627424/e1895f0104c5cd7fb0797d70f782d005a53701a0/1750589044/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256980961/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_88ddec97bc688866e9f721bfec70ba789d1b24b2.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_62ea64e6444e595117eb355d6a7b76c7c131246a.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/850190/854186/f15b26424b23d64837c8de0c7598cf48aedb45b4/1750589076/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257116359/248f9fda7af758c8c1658abe56a67b237d3c9d28/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_712025982bb09e2e6cf5c5d4387f5e20681d573e.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_bf05315e3aa4cd4867a579b1d367acfd6c235360.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/850190/790493/d831b6f3db2296ede5760d730c2248bce5fd6714/1750589075/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257076291/4f41a01bc6e7b3cfe0d80abaaa630d00dd427a8f/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_8ed77ea3b650d72f9030114cbc2e5b39db03a537.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_7839c98e47cb2131773b04f41766d7fe739f5246.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_a5723d74f01b811658ef06b900987b8a22ac43d3.1920x1080.jpg?t=1796632203"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_749151bc7ed0b043a6f7d1131c43d447ea72232c.1920x1080.jpg?t=1796632203"
+      }
+    ],
+    "reqMin": {
+      "os": "Windows 10",
+      "cpu": "i5 4690k",
+      "ram": "8 GB de mémoire",
+      "gpu": "GTX 1050 Ti (4GB VRAM)",
+      "storage": "12 GB d'espace disque disponible"
+    },
+    "reqRec": {
+      "os": "Windows 10",
+      "cpu": "i5 9400F",
+      "ram": "16 GB de mémoire",
+      "gpu": "GTX 1070 (8GB VRAM)",
+      "storage": "12 GB d'espace disque disponible"
+    },
+    "carousel": true,
+    "steamAppId": 850190,
+    "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/850190/logo.png",
+    "addedAt": "2026-12-22T11:35:20.463Z"
+  },
+  {
+    "id": 145,
+    "title": "WRC 8 FIA World Rally Championship",
+    "category": "Course",
+    "sourceVersion": 1,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/capsule_616x353.jpg?t=1725354099",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/library_hero.jpg?t=1725354099",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/capsule_616x353.jpg?t=1725354099",
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/library_600x900.jpg?t=1725354099",
+    "sizeNum": 19,
+    "size": "19 GB",
+    "publisher": "Nacon",
+    "pegi": 3,
+    "tags": [
+      "course automobile",
+      "simulation",
+      "sport"
+    ],
+    "description": "Jamais la simulation officielle WRC n’a été aussi complète et authentique. Nouvelle physique pour toutes les surfaces, mode carrière entièrement repensé, conditions météo dynamiques, 50 équipes, 14 pays, 100 tracés, challenges hebdomadaires et mode eSport…",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1004750/282107/b769c68a43c4370789875dd85bf8933922f12c3c/1751175116/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783634/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_870e7dffc6b6134adf3eedf989762ccbbb6dcd08.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_603cddbde02bb4b43c6f1a7b7032edc20855b3f4.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "video",
+        "url": "https://video.akamai.steamstatic.com/store_trailers/1004750/303719/892f84c151f6df988ab0af4d3cbf81e2fb31cb7f/1751175117/microtrailer.mp4",
+        "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795954/movie_full.jpg"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_79764ddbd0daacdd0189e6cf31ee707db32ca8d9.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_b00c4aff9634eba2013052cb13604c084528d9af.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_178588f92b78233610a09aa7d686e5bc9f2c2d1c.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_811feb2a213960137cababc3da24789d4a6f99c5.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_4fb7b0c024b9320b95033edf65d9ad5d67bfc546.1920x1080.jpg?t=1725354099"
+      },
+      {
+        "type": "image",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/ss_a2be5d147a8b35ffc4bf77a9a25d483d81979b4f.1920x1080.jpg?t=1725354099"
+      }
+    ],
+    "reqMin": {
+      "os": "Windows® 7 64bits",
+      "cpu": "Intel Core i3-2100 or AMD FX-4350",
+      "ram": "6 GB de mémoire",
+      "gpu": "Nvidia GeForce GTX 650 2GB or ATI Radeon HD 5870 2GB",
+      "storage": "19 GB d'espace disque disponible"
+    },
+    "reqRec": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Intel Core i5-6600 or AMD Ryzen 5 1600",
+      "ram": "8 GB de mémoire",
+      "gpu": "Nvidia GeForce GTX 1060 3GB or Radeon RX 580 4GB",
+      "storage": "19 GB d'espace disque disponible"
+    },
+    "carousel": true,
+    "steamAppId": 1004750,
+    "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/logo.png",
+    "addedAt": "2026-12-22T11:39:09.691Z"
   }
 ]
