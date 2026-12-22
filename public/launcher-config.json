@@ -37,14 +37,14 @@
       }
     },
     "slide2": {
-      "image": "",
+      "image": "https://github.com/Montrase/aimstore-api/blob/main/public/aimstore-noel2.jpg?raw=true",
       "title": {
-        "fr": "",
-        "en": ""
+        "fr": "joyeux noël sur Aimstore",
+        "en": "Merry Christmas at Aimstore"
       },
       "text": {
-        "fr": "",
-        "en": ""
+        "fr": "un noel plein de jeux gratuits sur AimStore ",
+        "en": "A Christmas full of free games on AimStore"
       },
       "button": {
         "label": {
